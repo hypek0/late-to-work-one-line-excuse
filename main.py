@@ -1,13 +1,14 @@
-# A late arrival blames a lock check, missed coffee, and yesterday’s meeting.
+# A delayed lift and lost breakfast turn into a neighbourly reassurance.
+# A neighbourly lift hold and a sacrificed breakfast earn a warm reversal.
 from pathlib import Path
 
 
 def main():
     fragments = [
-        "Maya, it’s 9:08 — ",
-        "I checked the door lock seven times, ",
-        "missed my coffee, ",
-        "and was punctual for the wrong thing: yesterday’s meeting.",
+        "Rosa, it’s 9:12 — ",
+        "I held the lift for my neighbour and his one slow goodbye; ",
+        "lost my toast, ",
+        "but he says I’m late because he’s too nice.",
     ]
     text = "".join(fragments)
     assert 1 <= len(text) <= 140, len(text)
