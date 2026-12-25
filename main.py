@@ -1,13 +1,13 @@
-# Write a short humorous excuse to the required output file.
+# A late arrival blames a lock check, missed coffee, and yesterday’s meeting.
 from pathlib import Path
 
 
 def main():
     fragments = [
-        "Sorry, boss — ",
-        "my 7:42 bus drove past my stop, ",
-        "so I chased it two streets ",
-        "and arrived as my own cardio excuse.",
+        "Maya, it’s 9:08 — ",
+        "I checked the door lock seven times, ",
+        "missed my coffee, ",
+        "and was punctual for the wrong thing: yesterday’s meeting.",
     ]
     text = "".join(fragments)
     assert 1 <= len(text) <= 140, len(text)
